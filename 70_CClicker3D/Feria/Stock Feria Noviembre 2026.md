@@ -3,10 +3,8 @@
 - [ ] Manteca x4
 - [x] Dragon flexi x4 ✅ 2026-11-02
 - [x] Clicker 1/2/3 Teclas x4 ✅ 2026-11-02
-- [ ] [[Flexagono|Flexagono]] x4
 - [ ] Spinner x4
 - [ ] Giroscopio x2
-- [ ] Medusa flexi x2
 - [ ] PentaSpin x2
 
 ### Sensoriales $6000
