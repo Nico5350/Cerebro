@@ -402,7 +402,7 @@
       "info": {
         "id": "default",
         "displayName": "Default (recommended)",
-        "description": "Opus 5.5 · Best for everyday, complex tasks"
+        "description": "Opus 5.6 · For complex work and everyday tasks"
       },
       "configuredModelId": "fbfbd756-56a8-4b2f-a6e8-3271a233830f",
       "configuredAt": 1792696164936
@@ -411,7 +411,7 @@
       "providerId": "fb2e424b-c047-47fb-8bce-7650096e67e0",
       "info": {
         "id": "sonnet",
-        "displayName": "Sonnet 5.5",
+        "displayName": "Sonnet 5.6",
         "description": "Most efficient for simpler tasks"
       },
       "configuredModelId": "adbd8fa3-e3b1-4d71-97f4-4120d9f585aa",
@@ -431,7 +431,7 @@
       "providerId": "fb2e424b-c047-47fb-8bce-7650096e67e0",
       "info": {
         "id": "opus",
-        "displayName": "Opus 5.5",
+        "displayName": "Opus 5.6",
         "description": "For complex work and everyday tasks"
       },
       "configuredModelId": "b9d6e3f6-2c77-42fc-a391-0a5eb9000400",
@@ -475,7 +475,7 @@
           "cacheRead": 0.25,
           "cacheWrite": 12.5
         },
-        "description": "Most capable for your hardest and longest-running tasks"
+        "description": "For your toughest challenges"
       },
       "configuredModelId": "bbbfa905-80cf-4271-8c51-17e99e16c368",
       "configuredAt": 1796931037161
@@ -541,7 +541,7 @@
           "cacheRead": 0.2,
           "cacheWrite": 2.5
         },
-        "description": "Efficient for routine tasks"
+        "description": "Most efficient for simpler tasks"
       },
       "configuredModelId": "38586bbc-09a0-45dc-bf5d-a3197bd03810",
       "configuredAt": 1796931037161
@@ -574,7 +574,7 @@
           "cacheRead": 0.5,
           "cacheWrite": 6.25
         },
-        "description": "Best for everyday, complex tasks"
+        "description": "For complex work and everyday tasks"
       },
       "configuredModelId": "6dafa60f-6e89-409c-b1d0-fc03abbfc8f1",
       "configuredAt": 1796931037161
@@ -607,7 +607,7 @@
           "cacheRead": 1,
           "cacheWrite": 12.5
         },
-        "description": "Most capable for your hardest and longest-running tasks"
+        "description": "For your toughest challenges"
       },
       "configuredModelId": "64707c4f-3d3c-499d-b92d-bd0ddbd24960",
       "configuredAt": 1796931037161
@@ -640,7 +640,7 @@
           "cacheRead": 0.5,
           "cacheWrite": 6.25
         },
-        "description": "Best for everyday, complex tasks"
+        "description": "For complex work and everyday tasks"
       },
       "configuredModelId": "a23388c8-8018-45ae-826e-65834f710c40",
       "configuredAt": 1796931037161
@@ -673,7 +673,7 @@
           "cacheRead": 0.5,
           "cacheWrite": 6.25
         },
-        "description": "Best for everyday, complex tasks"
+        "description": "For complex work and everyday tasks"
       },
       "configuredModelId": "9da8cc5d-0e03-4eaf-81cf-f8cede561db4",
       "configuredAt": 1796931037161
@@ -706,7 +706,7 @@
           "cacheRead": 0.5,
           "cacheWrite": 6.25
         },
-        "description": "Best for everyday, complex tasks"
+        "description": "For complex work and everyday tasks"
       },
       "configuredModelId": "6cba06c7-f9f2-4371-8b33-126de2409a9d",
       "configuredAt": 1796931037161
@@ -714,8 +714,8 @@
     {
       "providerId": "fb2e424b-c047-47fb-8bce-7650096e67e0",
       "info": {
-        "id": "claude-sonnet-4-6",
-        "displayName": "Sonnet 4.6",
+        "id": "claude-opus-5-5",
+        "displayName": "Opus 5.5",
         "modalities": {
           "input": [
             "text",
@@ -732,17 +732,50 @@
         },
         "reasoning": true,
         "toolCall": true,
-        "releaseDate": "2026-02-17",
+        "releaseDate": "2026-09-22",
         "cost": {
-          "input": 3,
-          "output": 15,
-          "cacheRead": 0.3,
-          "cacheWrite": 3.75
+          "input": 4,
+          "output": 20,
+          "cacheRead": 0.2,
+          "cacheWrite": 5
         },
-        "description": "Efficient for routine tasks"
+        "description": "For complex work and everyday tasks"
       },
-      "configuredModelId": "abb7afa7-d015-40c1-87a7-55184cdbd7be",
-      "configuredAt": 1796931037161
+      "configuredModelId": "46c24555-7f4f-499f-adf5-e10685a583cb",
+      "configuredAt": 1798486995180
+    },
+    {
+      "providerId": "fb2e424b-c047-47fb-8bce-7650096e67e0",
+      "info": {
+        "id": "claude-sonnet-5-5",
+        "displayName": "Sonnet 5.5",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-09-28",
+        "cost": {
+          "input": 2,
+          "output": 10,
+          "cacheRead": 0.1,
+          "cacheWrite": 2.5
+        },
+        "description": "Most efficient for simpler tasks"
+      },
+      "configuredModelId": "f0e6fe5a-cd63-4f54-97e3-d573ed9b02c1",
+      "configuredAt": 1798486995180
     }
   ],
   "backends": {
